@@ -1,0 +1,44 @@
+﻿@page
+@model BancoDePreguntas.Pages.CuentaUsuarios.LoginModel
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Banco de Preguntas - Login</title>
+    <link rel="stylesheet" href="~/css/login.css" />
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-image">
+            <img src="~/images/profesor.png" alt="Profesor" />
+        </div>
+
+        <div class="login-card">
+            <h2>REGISTRO DE PROFESORES</h2>
+            <p>Ingrese para cargar preguntas</p>
+
+            <form method="post" asp-antiforgery="true">
+                <div class="input-group">
+                    <input asp-for="Email" placeholder="Ingresar email..." />
+                </div>
+                <div class="input-group">
+                    <input asp-for="Clave" type="password" placeholder="Ingresar contraseña..." />
+                </div>
+
+                <a href="#" class="forgot">Olvidé mi contraseña</a>
+
+                <button type="submit" class="btn btn-primary">INICIAR SESIÓN</button>
+            </form>
+
+            <!-- Fuera del form: no dejar el enlace dentro del form -->
+            <a asp-page="/CuentaUsuarios/Register" class="btn btn-secondary">REGISTRARSE</a>
+
+            <!-- Mensaje de error -->
+            <div style="color:red; margin-top:8px;">@Model.ErrorMessage</div>
+        </div>
+    </div>
+</body>
+</html>

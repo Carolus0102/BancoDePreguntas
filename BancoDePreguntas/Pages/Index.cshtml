@@ -1,0 +1,68 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Bienvenido";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Banco de Preguntas - Iniciar sesión o registrarse</h2>
+
+    <div class="row justify-content-center">
+        <!-- Login -->
+        <div class="col-md-5 col-sm-12">
+            <div class="card shadow-sm mb-4">
+                <div class="card-header bg-primary text-white tezxt-center">
+                    <h4>Iniciar sesión</h4>
+                </div>
+                <div class="card-body">
+                    <form method="post" asp-page="/CuentaUsuarios/Login">
+                        <div class="form-group mb-3">
+                            <label for="EmailLogin">Correo electrónico</label>
+                            <input type="email" class="form-control" id="EmailLogin" name="Email" required />
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label for="PasswordLogin">Contraseña</label>
+                            <input type="password" class="form-control" id="PasswordLogin" name="Password" required />
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary">Iniciar sesión</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Registro -->
+        <div class="col-md-5 col-sm-12">
+            <div class="card shadow-sm mb-4">
+                <div class="card-header bg-success text-white text-center">
+                    <h4>Registrarse</h4>
+                </div>
+                <div class="card-body">
+                    <form method="post" asp-page="/CuentaUsuarios/Registro">
+                        <div class="form-group mb-3">
+                            <label for="NombreRegistro">Nombre</label>
+                            <input type="text" class="form-control" id="NombreRegistro" name="Nombre" required />
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label for="EmailRegistro">Correo electrónico</label>
+                            <input type="email" class="form-control" id="EmailRegistro" name="Email" required />
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label for="PasswordRegistro">Contraseña</label>
+                            <input type="password" class="form-control" id="PasswordRegistro" name="Password" required />
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-success">Crear cuenta</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

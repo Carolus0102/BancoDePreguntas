@@ -1,0 +1,24 @@
+﻿@page
+@model BancoDePreguntas.Pages.CuentaUsuarios.RegistroModel
+@{
+    ViewData["Title"] = "Registrarse";
+}
+
+<h2>Crear cuenta</h2>
+
+<form method="post">
+    <div>
+        <label>Correo:</label>
+        <input asp-for="Email" class="form-control" />
+    </div>
+    <div>
+        <label>Contraseña:</label>
+        <input asp-for="Clave" type="password" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary mt-2">Registrar</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Mensaje))
+{
+    <p>@Model.Mensaje</p>
+}

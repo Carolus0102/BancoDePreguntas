@@ -1,0 +1,68 @@
+﻿@page "{buscarUnidad?}"
+@model BancoDePreguntas.Pages.Preguntas.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+
+<form>
+    <p>
+        Unidad: <input type="text" asp-for="buscarUnidad" />
+        <input type="submit" value="Filtro" />
+    </p>
+</form>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ListaPreguntas[0].Texto)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ListaPreguntas[0].RespuestaCorrecta)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ListaPreguntas[0].Asignatura)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ListaPreguntas[0].Unidad)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ListaPreguntas[0].SubUnidad)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.ListaPreguntas) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Texto)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.RespuestaCorrecta)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Asignatura)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Unidad)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SubUnidad)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.PreguntaId">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.PreguntaId">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.PreguntaId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

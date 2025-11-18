@@ -1,0 +1,82 @@
+﻿body {
+    background: #fdf8f3;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 900px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.login-image img {
+    max-width: 350px;
+}
+
+.login-card {
+    width: 350px;
+}
+
+    .login-card h2 {
+        margin-bottom: 5px;
+        font-size: 22px;
+    }
+
+    .login-card p {
+        margin-bottom: 20px;
+        color: #666;
+    }
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+    .input-group input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+    }
+
+.forgot {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 15px;
+    color: #888;
+    text-decoration: none;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: #4e73df;
+    color: white;
+    border: none;
+    margin-bottom: 10px;
+}
+
+.btn-secondary {
+    background-color: #1cc88a;
+    color: white;
+    border: none;
+}
